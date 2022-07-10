@@ -2,7 +2,7 @@ Welcome to the RimTrust wiki!
 
 RimTrust was created in late 2020 and started as an offline mod for myself. It started out simple with core features originally based on RimBank by user19990313 (3 more hidden). I grabed the 1.1 version of Mlie (Bar0th) and ported them to version 1.2, which was not available then.
 I gradually expanded the features from the banknote concept to other stuff that I liked to have in my playthroughs.
-One of the new core features is that the trust funds and trust legacy skills a carried over between saves.
+One of the new core features is that the trust funds and legacy skills a carried over between saves.
 
 The mod now contains several additional subfeatures like:
 - an interest drop incident, that gives you interest on the hard-deposited silver you cannot access anymore otherwise, and the trust ledger console as a building to hard-deposit your silver
