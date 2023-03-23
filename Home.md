@@ -9,4 +9,4 @@ The mod now contains several additional subfeatures like:
 - whole new legacy skills feature, allowing to save a portion of the best skill level of your chosen pawns (with comes with its own costs as a side effect) and items, buildings and hediffs attached to that concept
 - a trustee collector incident, on all colonists' death you have a chance that some of your colony wealth (silver, banknotes, gold, art) will be sold for a portion of its original value
 - custom nutrient supplement pills (high tech non-perishable food in case of food shortages), along with buildings and workerdefs for that
-- an augmented sniper rifle, a more high tech version of the standard sniper rifle with less warm-up and cooldown, greater range, higher damage and higher accuracy.
+- an augmented sniper rifle, a more high tech version of the standard sniper rifle with less warm-up and cooldown, slightly smaller range, higher damage and higher accuracy.
