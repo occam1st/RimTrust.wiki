@@ -7,7 +7,7 @@ One of the new core features is a legacy / ascension that carries several stats 
 The mod now contains several additional subfeatures like:
 - an interest drop incident, that gives you interest on the hard-deposited silver you cannot access anymore otherwise, and the trust ledger console as a building to hard-deposit your silver
 - whole new legacy skills feature, allowing to save a portion of the best skill level of your chosen pawns (with comes with its own costs as a side effect) and items, buildings and hediffs attached to that concept
-- a trustee collector incident, on all colonists' death you have a chance that some of your colony wealth (silver, banknotes, gold, art) will be sold for a portion of its original value
+- a trustee collector incident, on all colonists' death you have a chance that some of your colony wealth (silver, banknotes, gold, art) will be sold for a portion of its original value (this incident is no longer needed with the 1.5 "continue colony" option and might be broken. will most likely be removed or changed for 1.5
 - legacy research feature, a way to speed up your early game if you can load previously unlocked and saved research projects
 - legacy power: with enough power saved in the subspace you can have your own power generation trust ledger console!
 - custom nutrient supplement pills (high tech non-perishable food in case of food shortages), along with buildings and workerdefs for that
