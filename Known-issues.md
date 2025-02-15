@@ -1,0 +1,5 @@
+Known issues:
+
+-with the steam workshop version, the power consumption for the trust ledger console get last values of my own legacy playthroughs. This is because updating the mod will upload the local files of my local RimTrust mod folder. In order to fix this I either must manually edit the xml file before and after each steam update or I might seperate versions and play locally with the steam version, so the offline mod folder of RimTrust is a dev environment only. Until I have this fixed you might start with a lower than usual power consumption for the TLC or even already have your own power plant. enjoy!
+
+-this is to some extend also true for the github version. There I only added a lower (not negative) power consumption xml file for the TLC once, which will get fixed in future versions to have the original 150W power consumption.
